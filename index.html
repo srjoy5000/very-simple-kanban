@@ -1,0 +1,34 @@
+<!-- from https://www.youtube.com/watch?v=BiA08jfr4RU&t=6529s -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Simple 看板(Kanban) Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>My Simple 看板(Kanban) Board</h1>
+        <div class="board">
+            <!-- list 1 -->
+            <div class="list" id="list1">
+                <h2>To Do</h2>
+                <div class="item" draggable="true" id="item1">Wash Dishes</div>
+                <div class="item" draggable="true" id="item2">Buy Groceries</div>
+            </div>
+            <!-- list 2 -->
+            <div class="list" id="list2">
+                <h2>In Progress</h2>
+                <div class="item" draggable="true" id="item3">Wash Dishes</div>
+            </div>
+            <!-- list 3 -->
+            <div class="list" id="list3">
+                <h2>Done</h2>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
